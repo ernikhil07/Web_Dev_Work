@@ -9,7 +9,7 @@ const listingSchema=new Schema({
     description: String,
     images: [
     {
-      filename: String,
+      filename: String, 
       url: String,
     }
   ],
